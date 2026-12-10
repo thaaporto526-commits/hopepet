@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import projects from "@/public/projects.png";
@@ -61,12 +62,13 @@ export default function Projects() {
 
   return (
     <Section id="projects" className="bg-muted/50">
-      <div className="max-w-5xl mx-auto mb-16">
+      {/* ENTREVISTA COM A VETERINÁRIA */}
+      <div className="max-w-5xl mx-auto mb-10">
         <div className="bg-card border rounded-3xl overflow-hidden shadow-sm">
           <div className="grid grid-cols-1 md:grid-cols-5 items-center">
             <div className="md:col-span-3 p-6 sm:p-8 lg:p-10">
               <span className="text-primary text-sm font-semibold uppercase tracking-wider">
-                Ação em destaque
+                Destaque 01 • Entrevista
               </span>
 
               <h2
@@ -129,6 +131,45 @@ export default function Projects() {
         </div>
       </div>
 
+      {/* AÇÃO DO KIT DE PRODUTOS */}
+      <div className="max-w-5xl mx-auto mb-20">
+        <div className="bg-card border rounded-3xl overflow-hidden shadow-sm">
+          <div className="grid grid-cols-1 md:grid-cols-2 items-center">
+            <div className="relative w-full h-72 sm:h-96 md:h-full md:min-h-[420px]">
+              <Image
+                src="/368b56d6-c30b-422e-a507-d447ac956362.jpeg"
+                alt="Kit de produtos enviado pela Hopepet a um protetor independente"
+                fill
+                unoptimized
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+            </div>
+
+            <div className="p-6 sm:p-8 lg:p-10">
+              <span className="text-primary text-sm font-semibold uppercase tracking-wider">
+                Destaque 02 • Ação realizada
+              </span>
+
+              <h2
+                className={`${playfair.className} text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight mt-3 mb-5`}
+              >
+                Apoio a quem dedica a vida aos animais
+              </h2>
+
+              <p className="text-muted-foreground leading-relaxed">
+                A Hopepet preparou e enviou um kit com produtos para um
+                protetor independente que acolhe e cuida de cães e gatos.
+                Uma iniciativa de apoio a quem dedica seu tempo e carinho
+                à proteção animal, ajudando a tornar essa missão um pouco
+                mais leve.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* OUTRAS AÇÕES */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 mb-16 sm:mb-20">
         <div className="order-2 md:order-1">
           <span className="text-primary text-sm font-semibold uppercase tracking-wider">
@@ -138,7 +179,7 @@ export default function Projects() {
           <h2
             className={`${playfair.className} text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight text-balance mt-2 mb-3`}
           >
-            Ações que transformam vidas
+            Outras ações que transformam vidas
           </h2>
 
           <p className="text-muted-foreground text-base sm:text-lg text-pretty mb-6 sm:mb-8">
