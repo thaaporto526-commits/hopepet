@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import projects from "@/public/projects.png";
@@ -79,7 +78,7 @@ export default function Projects() {
 
               <p className="text-muted-foreground leading-relaxed mb-4">
                 Por trás de cada cuidado existe uma história. Nesta entrevista,
-                a veterinária <strong className="text-foreground">Daiane Vanessa</strong>
+                a veterinária <strong className="text-foreground">Daiane Vanessa</strong>{" "}
                 compartilha sua trajetória profissional, os desafios da rotina
                 em uma clínica veterinária e suas experiências dedicadas ao
                 cuidado dos animais.
@@ -218,10 +217,12 @@ export default function Projects() {
                     <Button
                       variant="outline"
                       className="w-full sm:w-auto px-4 py-5 rounded-xl font-semibold"
-                      render={<Link href="/projects" />}
+                      asChild
                     >
-                      <span className="text-sm">Conheça nossas ações</span>
-                      <ArrowRight className="w-4 h-4 ml-1" />
+                      <Link href="/projects">
+                        <span className="text-sm">Conheça nossas ações</span>
+                        <ArrowRight className="w-4 h-4 ml-1" />
+                      </Link>
                     </Button>
                   </CardFooter>
                 )}
