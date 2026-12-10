@@ -8,17 +8,16 @@ import SupportSection from "@/components/home/support-section";
 import PartnersSection from "@/components/home/partners-section";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen">
-      <Hero />
-      <About />
-      <Projects />
-      <Adoption />
-      <Comments />
-      <News />
-      <VetInterview />
-      <SupportSection />
-      <PartnersSection />
-    </main>
-  );
+return (
+<main className="min-h-screen">
+<Hero />
+<About />
+<Projects />
+<Adoption />
+<Comments />
+<News />
+<SupportSection />
+<PartnersSection />
+</main>
+);
 }
